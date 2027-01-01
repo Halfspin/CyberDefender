@@ -1,4 +1,5 @@
 ## What You'll Build
+Basec on Ed Donners implementation, tuned for Docker.
 
 The **Cybersecurity Analyzer** is an AI-powered web application that analyzes Python code for security vulnerabilities. It combines:
 - OpenAI's latest models for intelligent code analysis
